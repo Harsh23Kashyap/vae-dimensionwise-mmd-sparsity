@@ -1,0 +1,710 @@
+{
+ "validator": "validate/validate_main.py",
+ "inputs": {
+  "results/main/control-seed11.json": "6fc16d41429335529bb21cdc662bc27b1719863b17f23b94699868049367d04f",
+  "results/main/control-seed12.json": "a881464d094a8f30127d13113f18d93106ce5dc96f0fa69da846ace4ed6dd6e7",
+  "results/main/control-seed13.json": "bc743f054438677ae6c2098700864652df0b29c90794f4a5acd582a59cdadb7a",
+  "results/main/control-seed14.json": "d480bfdfb359d0fa812cbc88126bb839c15abd27152861a3b25f261fd91bd177",
+  "results/main/control-seed15.json": "3e96efbf2b03f9d9303bfed89f56b7c1e185eacebd6fe97f33bd4cedcd4b500d",
+  "results/main/dim-seed11.json": "1b994c8ba20340593f007d278f12cf3ed141c4a0204948bec75a74ec6e430b3d",
+  "results/main/dim-seed12.json": "a36b7a462bd8f6855e971f2c52bdd89c65ea1b555f2152cea2d082bb8eb4bd24",
+  "results/main/dim-seed13.json": "7560355177fdea2bb47861b671075e862ec5cc50678a36d088de0bc6953e5085",
+  "results/main/dim-seed14.json": "53171b458bea508231fd8fa4c4418e7f0b61e9239fb5892cc9551b448dc0d0c5",
+  "results/main/dim-seed15.json": "a31c5a5fc905da834710182be983af8a9490e68a648a2530cc78dedf75fdc1ee",
+  "results/main/joint-seed11.json": "308f070529a3714a675b6bf2412fb85ee20b424fd8890f9b536f35a4231cfd05",
+  "results/main/joint-seed12.json": "d46c2069afd3c5dd4766e68e096d12977320ecdd0dfd87254b8b99078a12ca3d",
+  "results/main/joint-seed13.json": "d45230b841a7d4af92d664cc2a673a06de555684c9ef51e46b4696999709e0f4",
+  "results/main/joint-seed14.json": "b7942b2a21d2414a26b47d666c6155539d53e534b426d882cb971b9e77ffbfc0",
+  "results/main/joint-seed15.json": "a9c9f1fca03f4718cf4be5cc739f63c8734128774f71d9d63b3a59d8f39a933c",
+  "results/main-analysis.json": "0533aed4be5f02c8df977439943c8c5a3c553e66fc13628ca6724536375243dc"
+ },
+ "passed": true,
+ "n_checks": 127,
+ "n_checks_ok": 127,
+ "checks": [
+  {
+   "name": "membership: 3 arms x 5 seeds, no duplicates",
+   "ok": true,
+   "detail": "15 rows, expected 15"
+  },
+  {
+   "name": "control-seed11: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed11: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 0.0, dim"
+  },
+  {
+   "name": "control-seed11: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "control-seed11: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.2946268618106842"
+  },
+  {
+   "name": "control-seed11: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed11: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed11: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed11: alpha 0 progress reg term is zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed12: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed12: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 0.0, dim"
+  },
+  {
+   "name": "control-seed12: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "control-seed12: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.28520819544792175"
+  },
+  {
+   "name": "control-seed12: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed12: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed12: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed12: alpha 0 progress reg term is zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed13: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed13: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 0.0, dim"
+  },
+  {
+   "name": "control-seed13: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "control-seed13: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.28851333260536194"
+  },
+  {
+   "name": "control-seed13: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed13: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed13: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed13: alpha 0 progress reg term is zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed14: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed14: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 0.0, dim"
+  },
+  {
+   "name": "control-seed14: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "control-seed14: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.26890164613723755"
+  },
+  {
+   "name": "control-seed14: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed14: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed14: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed14: alpha 0 progress reg term is zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed15: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed15: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 0.0, dim"
+  },
+  {
+   "name": "control-seed15: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "control-seed15: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.2832680344581604"
+  },
+  {
+   "name": "control-seed15: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed15: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed15: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control-seed15: alpha 0 progress reg term is zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed11: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed11: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, dim"
+  },
+  {
+   "name": "dim-seed11: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "dim-seed11: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.332352876663208"
+  },
+  {
+   "name": "dim-seed11: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed11: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed11: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed12: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed12: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, dim"
+  },
+  {
+   "name": "dim-seed12: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "dim-seed12: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.3394045829772949"
+  },
+  {
+   "name": "dim-seed12: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed12: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed12: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed13: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed13: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, dim"
+  },
+  {
+   "name": "dim-seed13: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "dim-seed13: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.34196972846984863"
+  },
+  {
+   "name": "dim-seed13: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed13: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed13: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed14: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed14: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, dim"
+  },
+  {
+   "name": "dim-seed14: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "dim-seed14: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.347936749458313"
+  },
+  {
+   "name": "dim-seed14: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed14: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed14: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed15: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed15: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, dim"
+  },
+  {
+   "name": "dim-seed15: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "dim-seed15: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.32080045342445374"
+  },
+  {
+   "name": "dim-seed15: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed15: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dim-seed15: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed11: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed11: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, joint"
+  },
+  {
+   "name": "joint-seed11: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "joint-seed11: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.29108285903930664"
+  },
+  {
+   "name": "joint-seed11: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed11: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed11: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed12: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed12: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, joint"
+  },
+  {
+   "name": "joint-seed12: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "joint-seed12: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.28623828291893005"
+  },
+  {
+   "name": "joint-seed12: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed12: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed12: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed13: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed13: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, joint"
+  },
+  {
+   "name": "joint-seed13: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "joint-seed13: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.2749539017677307"
+  },
+  {
+   "name": "joint-seed13: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed13: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed13: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed14: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed14: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, joint"
+  },
+  {
+   "name": "joint-seed14: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "joint-seed14: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.26987919211387634"
+  },
+  {
+   "name": "joint-seed14: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed14: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed14: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed15: file name matches arm and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed15: config matches PROTOCOL arm",
+   "ok": true,
+   "detail": "0.8, 100.0, joint"
+  },
+  {
+   "name": "joint-seed15: steps == 120",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "joint-seed15: sparsity in [0, 1]",
+   "ok": true,
+   "detail": "0.2818143665790558"
+  },
+  {
+   "name": "joint-seed15: spike_share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed15: identical to receipt stdout, exit 0, command matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "joint-seed15: progress log steps 20..120",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: stored diffs equal recomputed per seed order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: stored mean_diff equals recomputed",
+   "ok": true,
+   "detail": "-0.05569915771484375 vs -0.05569915771484375"
+  },
+  {
+   "name": "primary: stored sd_diff equals recomputed",
+   "ok": true,
+   "detail": "0.016747441748840738 vs 0.016747441748840738"
+  },
+  {
+   "name": "primary: stored ci95 equals recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: n_pairs == 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: discordant pairs count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: verdict with magnitude 0.03 and sign floor 4 of 5 equals stored verdict",
+   "ok": true,
+   "detail": "recomputed joint lower, stored joint lower"
+  },
+  {
+   "name": "mechanism: mmd_dim_test joint > dim for every seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash environment/pyproject.toml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash environment/uv.lock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash scripts/analyse_main.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash scripts/run_main.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash src/dd.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash src/joint.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash tests/test_core.py",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder stored per-seed diffs",
+   "rejected": true
+  },
+  {
+   "name": "change one score (joint seed 13 +0.01)",
+   "rejected": true
+  },
+  {
+   "name": "change stored mean difference",
+   "rejected": true
+  },
+  {
+   "name": "membership: drop dim seed 15",
+   "rejected": true
+  },
+  {
+   "name": "membership: duplicate seed 14 in dim",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap arm labels dim and joint at seed 12",
+   "rejected": true
+  },
+  {
+   "name": "flip stored verdict to tie",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.05569915771484375,
+  "diffs": [
+   -0.04127001762390137,
+   -0.05316630005836487,
+   -0.06701582670211792,
+   -0.07805755734443665,
+   -0.03898608684539795
+  ],
+  "mean_diff": -0.05569915771484375,
+  "sd_diff": 0.016747441748840738,
+  "ci95": [
+   -0.07649051949927602,
+   -0.03490779593041149
+  ],
+  "negative_pairs": 5,
+  "n_pairs": 5,
+  "verdict": "joint lower"
+ }
+}

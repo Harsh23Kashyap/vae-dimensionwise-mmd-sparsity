@@ -1,0 +1,15 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["disentangling-sparsity-prefs"],
+  "steps": [
+    {"name": "choose seed 14", "actions": [{"click": "[data-seed='14']"}], "expect": [{"text": ["#card", "Seed 14"]}, {"text": ["#card", "-0.0781"]}]},
+    {"name": "open reproduction", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "#repro-line"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

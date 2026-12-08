@@ -1,0 +1,168 @@
+{
+ "light": {
+  "bg": "#f6f2ea",
+  "raised": "#fffcf6",
+  "ink": "#2a2521",
+  "muted": "#5e554d",
+  "accent": "#9c6054",
+  "control": "#776d64",
+  "line": "#8f857b",
+  "accent_ink": "#8a5045"
+ },
+ "dark": {
+  "bg": "#1c1917",
+  "raised": "#26221f",
+  "ink": "#ece6dc",
+  "muted": "#b5aba0",
+  "accent": "#e0a597",
+  "control": "#9c9288",
+  "line": "#7e756c",
+  "accent_ink": "#e0a597"
+ },
+ "pairs": [
+  {
+   "name": "light ink on bg",
+   "fg": "#2a2521",
+   "bg": "#f6f2ea",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on bg",
+   "fg": "#5e554d",
+   "bg": "#f6f2ea",
+   "kind": "text"
+  },
+  {
+   "name": "light accent dot and rule on bg",
+   "fg": "#9c6054",
+   "bg": "#f6f2ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light control series on bg",
+   "fg": "#776d64",
+   "bg": "#f6f2ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light stitch and axis line on bg",
+   "fg": "#8f857b",
+   "bg": "#f6f2ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on raised",
+   "fg": "#2a2521",
+   "bg": "#fffcf6",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on raised",
+   "fg": "#5e554d",
+   "bg": "#fffcf6",
+   "kind": "text"
+  },
+  {
+   "name": "light accent dot and rule on raised",
+   "fg": "#9c6054",
+   "bg": "#fffcf6",
+   "kind": "ui"
+  },
+  {
+   "name": "light control series on raised",
+   "fg": "#776d64",
+   "bg": "#fffcf6",
+   "kind": "ui"
+  },
+  {
+   "name": "light stitch and axis line on raised",
+   "fg": "#8f857b",
+   "bg": "#fffcf6",
+   "kind": "ui"
+  },
+  {
+   "name": "light button text on accent ink",
+   "fg": "#f6f2ea",
+   "bg": "#8a5045",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on bg",
+   "fg": "#ece6dc",
+   "bg": "#1c1917",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on bg",
+   "fg": "#b5aba0",
+   "bg": "#1c1917",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text on bg",
+   "fg": "#e0a597",
+   "bg": "#1c1917",
+   "kind": "text"
+  },
+  {
+   "name": "dark control series on bg",
+   "fg": "#9c9288",
+   "bg": "#1c1917",
+   "kind": "ui"
+  },
+  {
+   "name": "dark stitch and axis line on bg",
+   "fg": "#7e756c",
+   "bg": "#1c1917",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on raised",
+   "fg": "#ece6dc",
+   "bg": "#26221f",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on raised",
+   "fg": "#b5aba0",
+   "bg": "#26221f",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text on raised",
+   "fg": "#e0a597",
+   "bg": "#26221f",
+   "kind": "text"
+  },
+  {
+   "name": "dark control series on raised",
+   "fg": "#9c9288",
+   "bg": "#26221f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark stitch and axis line on raised",
+   "fg": "#7e756c",
+   "bg": "#26221f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark button text on accent",
+   "fg": "#1c1917",
+   "bg": "#e0a597",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink text on bg",
+   "fg": "#8a5045",
+   "bg": "#f6f2ea",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink text on raised",
+   "fg": "#8a5045",
+   "bg": "#fffcf6",
+   "kind": "text"
+  }
+ ]
+}

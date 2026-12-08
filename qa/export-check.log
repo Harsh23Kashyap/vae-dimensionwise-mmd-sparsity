@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/disentangling-sparsity-seed-11.json"
+exit 0
+seed card check PASS
+

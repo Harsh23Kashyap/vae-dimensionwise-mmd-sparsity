@@ -1,0 +1,13 @@
+{
+ "arm": "joint",
+ "seed": 12,
+ "steps": 120,
+ "seconds": 100.3,
+ "test_sparsity": 0.28623828291893005,
+ "spike_share": 0.11666200309991837,
+ "mmd_dim_test": 10.329488754272461,
+ "test_recon_lpx_mean_encoding": 986.9179077148438,
+ "gamma": 0.8,
+ "alpha": 100.0,
+ "reg": "joint"
+}

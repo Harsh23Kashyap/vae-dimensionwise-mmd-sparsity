@@ -1,0 +1,95 @@
+{
+ "paper": {
+  "title": "Disentangling Disentanglement in Variational Autoencoders",
+  "version": "arXiv v3 (1812.02833v3)",
+  "url": "https://arxiv.org/abs/1812.02833",
+  "pdf_sha256": "1abe22da39243462a3acb65ce03bba3590f4c41f22978998c9f84e68ed4baaf5"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "5 An Objective for Enforcing Decomposition",
+  "6 Experiments (6.1, 6.2, 6.3 in full)",
+  "7 Discussion",
+  "8 Conclusions",
+  "B Experimental Details: Sparsity, Fashion-MNIST"
+ ],
+ "pages_total": 19,
+ "pages_read": 8,
+ "pages_skimmed": 11,
+ "pages_read_list": [
+  1,
+  2,
+  5,
+  6,
+  7,
+  8,
+  9,
+  15
+ ],
+ "figures_total": 4,
+ "figures_inspected": [
+  "Figure 3 left: sparsity vs alpha (rendered from images/fashionmnist/d50/sparsity.pdf)",
+  "Figure 3 center: reconstruction log-likelihood vs alpha (recon.pdf)",
+  "Figure 3 right: MMD vs alpha (divergence.pdf)",
+  "Figure 3 legend (legend.pdf)",
+  "Figure 4: qualitative sparsity, read from caption and LaTeX only"
+ ],
+ "code": {
+  "repo": "https://github.com/iffsid/disentangling-disentanglement",
+  "commit": "3396d40f46c34dd928a1241f567a86276b0ff41b",
+  "license": "GPL-3.0",
+  "files_read": [
+   {
+    "path": "src/models/vae_fashion_mnist.py",
+    "lines": 144
+   },
+   {
+    "path": "src/objectives.py",
+    "lines": 44
+   },
+   {
+    "path": "src/regularisers.py",
+    "lines": 70
+   },
+   {
+    "path": "src/metrics.py",
+    "lines": 44
+   },
+   {
+    "path": "src/distributions/sparse.py",
+    "lines": 39
+   },
+   {
+    "path": "src/experimental_settings/sparsity.sh",
+    "lines": 6
+   },
+   {
+    "path": "src/main.py",
+    "lines": 163
+   },
+   {
+    "path": "README.md",
+    "lines": 47
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "src/models/vae_dsprites.py, src/models/vae_pinwheel.py, scripts/",
+   "reason": "not on the reproduced code path"
+  },
+  {
+   "path": "Appendix A, C, D and Sections 2 to 4",
+   "reason": "skimmed at express depth; no claim is drawn from them"
+  }
+ ],
+ "open_questions": [
+  "The paper states sigma_0^2 = 0.05 for the spike component, but src/distributions/sparse.py uses 0.05 as the standard deviation (variance 0.0025).",
+  "Appendix B gives Adam beta1 = 0.5; sparsity.sh does not pass --beta1, so main.py uses its default 0.9, and the optimiser is AMSGrad.",
+  "Figure 3 values are only given as plots; numbers in the notes are read off the rendered figure.",
+  "analyse.py reports sparsity on the test set from mean encodings; the paper text says averaged over the dataset without naming the split.",
+  "Per-step CPU time is unmeasured, so the reduced epoch count is not fixed yet."
+ ]
+}

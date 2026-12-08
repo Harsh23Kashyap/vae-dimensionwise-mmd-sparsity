@@ -1,0 +1,13 @@
+{
+ "arm": "dim",
+ "seed": 11,
+ "steps": 120,
+ "seconds": 86.4,
+ "test_sparsity": 0.332352876663208,
+ "spike_share": 0.14274799823760986,
+ "mmd_dim_test": 1.613541603088379,
+ "test_recon_lpx_mean_encoding": 918.485595703125,
+ "gamma": 0.8,
+ "alpha": 100.0,
+ "reg": "dim"
+}

@@ -1,0 +1,123 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from uv.lock, no new build); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1; new output directory",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/python3 -B ./validate/rerun_clean.py ./results/rerun-1 11"
+ ],
+ "rerun_dir": "results/rerun-1",
+ "scope": "3 of 15 sealed runs rerun (seed 11 for arms control, dim, joint)",
+ "compared": [
+  "control-seed11.json:arm",
+  "control-seed11.json:seed",
+  "control-seed11.json:steps",
+  "control-seed11.json:gamma",
+  "control-seed11.json:alpha",
+  "control-seed11.json:reg",
+  "control-seed11.json:test_sparsity",
+  "dim-seed11.json:arm",
+  "dim-seed11.json:seed",
+  "dim-seed11.json:steps",
+  "dim-seed11.json:gamma",
+  "dim-seed11.json:alpha",
+  "dim-seed11.json:reg",
+  "dim-seed11.json:test_sparsity",
+  "joint-seed11.json:arm",
+  "joint-seed11.json:seed",
+  "joint-seed11.json:steps",
+  "joint-seed11.json:gamma",
+  "joint-seed11.json:alpha",
+  "joint-seed11.json:reg",
+  "joint-seed11.json:test_sparsity"
+ ],
+ "excluded_fields": [
+  "seconds"
+ ],
+ "tolerances": {
+  "test_sparsity": 0.01
+ },
+ "matched": true,
+ "differences": [],
+ "observed": [
+  {
+   "field": "control-seed11.json:test_sparsity",
+   "original": 0.2946268618106842,
+   "rerun": 0.2946268618106842,
+   "abs_diff": 0.0
+  },
+  {
+   "field": "control-seed11.json:spike_share",
+   "original": 0.11813399940729141,
+   "rerun": 0.11813399940729141,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  },
+  {
+   "field": "control-seed11.json:mmd_dim_test",
+   "original": 24.962013244628906,
+   "rerun": 24.962013244628906,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  },
+  {
+   "field": "control-seed11.json:test_recon_lpx_mean_encoding",
+   "original": 996.9193725585938,
+   "rerun": 996.9193725585938,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  },
+  {
+   "field": "dim-seed11.json:test_sparsity",
+   "original": 0.332352876663208,
+   "rerun": 0.332352876663208,
+   "abs_diff": 0.0
+  },
+  {
+   "field": "dim-seed11.json:spike_share",
+   "original": 0.14274799823760986,
+   "rerun": 0.14274799823760986,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  },
+  {
+   "field": "dim-seed11.json:mmd_dim_test",
+   "original": 1.613541603088379,
+   "rerun": 1.613541603088379,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  },
+  {
+   "field": "dim-seed11.json:test_recon_lpx_mean_encoding",
+   "original": 918.485595703125,
+   "rerun": 918.485595703125,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  },
+  {
+   "field": "joint-seed11.json:test_sparsity",
+   "original": 0.29108285903930664,
+   "rerun": 0.29108285903930664,
+   "abs_diff": 0.0
+  },
+  {
+   "field": "joint-seed11.json:spike_share",
+   "original": 0.11862000077962875,
+   "rerun": 0.11862000077962875,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  },
+  {
+   "field": "joint-seed11.json:mmd_dim_test",
+   "original": 9.474080085754395,
+   "rerun": 9.474080085754395,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  },
+  {
+   "field": "joint-seed11.json:test_recon_lpx_mean_encoding",
+   "original": 972.5889892578125,
+   "rerun": 972.5889892578125,
+   "abs_diff": 0.0,
+   "rule": "reported only, PROTOCOL.md sets no tolerance"
+  }
+ ]
+}

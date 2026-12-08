@@ -1,0 +1,28 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/execute_main.py",
+ "started": "2026-12-05T23:32:29+0530",
+ "finished": "2026-12-06T00:00:29+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/main/control-seed11.json",
+  "results/main/control-seed12.json",
+  "results/main/control-seed13.json",
+  "results/main/control-seed14.json",
+  "results/main/control-seed15.json",
+  "results/main/dim-seed11.json",
+  "results/main/dim-seed12.json",
+  "results/main/dim-seed13.json",
+  "results/main/dim-seed14.json",
+  "results/main/dim-seed15.json",
+  "results/main/joint-seed11.json",
+  "results/main/joint-seed12.json",
+  "results/main/joint-seed13.json",
+  "results/main/joint-seed14.json",
+  "results/main/joint-seed15.json",
+  "results/main-analysis.json",
+  "results/main/driver-progress.jsonl",
+  "results/extension-driver.log"
+ ],
+ "receipts": 16
+}

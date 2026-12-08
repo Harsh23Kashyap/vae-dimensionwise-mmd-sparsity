@@ -1,0 +1,323 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the 10,000 Fashion-MNIST test images, the full-vector kernel (joint) gave lower Hoyer sparsity than the paper's dimension-wise kernel (dim) in 5 of 5 seed pairs.",
+   "display_values": [
+    "10,000",
+    "5",
+    "5"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Mean paired difference, joint minus dim: -0.0557 (SD 0.0167, 95% interval -0.0765 to -0.0349).",
+   "display_values": [
+    "-0.0557",
+    "0.0167",
+    "95%",
+    "-0.0765",
+    "-0.0349"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The sealed target (interval upper end below 0, magnitude at least 0.03, at least 4 of 5 pairs with that sign) was met, so the verdict is joint lower.",
+   "display_values": [
+    "0",
+    "0.03",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Seed means over 5 networks per arm: dim 0.3365, joint 0.2808, control (alpha 0) 0.2841.",
+   "display_values": [
+    "5",
+    "0.3365",
+    "0.2808",
+    "0",
+    "0.2841"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The dimension-wise kernel raised sparsity by 0.052 over the alpha 0 control, the direction the paper reports; the full-vector kernel stayed close to the control.",
+   "display_values": [
+    "0.052",
+    "0"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Mechanism check held at 5 of 5 seeds: dimension-wise MMD to the prior was 9.47 to 10.33 for joint against 1.26 to 1.61 for dim (control 24.06 to 26.07).",
+   "display_values": [
+    "5",
+    "9.47",
+    "10.33",
+    "1.26",
+    "1.61",
+    "24.06",
+    "26.07"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "An independent validation script passed 127 of 127 checks and rejected 7 of 7 corrupted inputs.",
+   "display_values": [
+    "127",
+    "127",
+    "7",
+    "7"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A clean rerun of 3 of 15 sealed runs reproduced test sparsity exactly (difference 0.0 against a tolerance of 0.01).",
+   "display_values": [
+    "3",
+    "15",
+    "0.0",
+    "0.01"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Training was 1 epoch (120 steps of batch 500) against the paper's 80 epochs, with 5 networks per arm against the paper's 8.",
+   "display_values": [
+    "1",
+    "120",
+    "500",
+    "80",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Our alpha gain of 0.052 is smaller than the paper's about 0.19 read off Figure 3; the ordering matches, so this is a difference in setup.",
+   "display_values": [
+    "0.052",
+    "0.19",
+    "3"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The development baseline against the paper's Figure 3 did not run, so there is no fidelity verdict.",
+   "display_values": [
+    "3"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Setting: gamma 0.8, beta 1, alpha 100, latent dimension 50.",
+   "display_values": [
+    "0.8",
+    "1",
+    "100",
+    "50"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Test Hoyer sparsity per seed (11 to 15): control 0.2946, 0.2852, 0.2885, 0.2689, 0.2833; dim 0.3324, 0.3394, 0.3420, 0.3479, 0.3208; joint 0.2911, 0.2862, 0.2750, 0.2699, 0.2818.",
+   "display_values": [
+    "11",
+    "15",
+    "0.2946",
+    "0.2852",
+    "0.2885",
+    "0.2689",
+    "0.2833",
+    "0.3324",
+    "0.3394",
+    "0.3420",
+    "0.3479",
+    "0.3208",
+    "0.2911",
+    "0.2862",
+    "0.2750",
+    "0.2699",
+    "0.2818"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Dimension-wise MMD to the prior on test mean encodings per seed (11 to 15): control 24.96, 24.68, 24.55, 26.07, 24.06; dim 1.61, 1.42, 1.28, 1.26, 1.47; joint 9.47, 10.33, 10.07, 10.00, 9.54.",
+   "display_values": [
+    "11",
+    "15",
+    "24.96",
+    "24.68",
+    "24.55",
+    "26.07",
+    "24.06",
+    "1.61",
+    "1.42",
+    "1.28",
+    "1.26",
+    "1.47",
+    "9.47",
+    "10.33",
+    "10.07",
+    "10.00",
+    "9.54"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Paired differences, joint minus dim, for seeds 11 to 15: -0.0413, -0.0532, -0.0670, -0.0781, -0.0390.",
+   "display_values": [
+    "11",
+    "15",
+    "-0.0413",
+    "-0.0532",
+    "-0.0670",
+    "-0.0781",
+    "-0.0390"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 11,
+   "diff_joint_minus_dim": "-0.0413",
+   "arms": {
+    "control": {
+     "sparsity": "0.2946",
+     "mmd_dim": "24.96",
+     "steps": 120,
+     "source": "results/main/control-seed11.json",
+     "source_sha256": "6fc16d41429335529bb21cdc662bc27b1719863b17f23b94699868049367d04f"
+    },
+    "dim": {
+     "sparsity": "0.3324",
+     "mmd_dim": "1.61",
+     "steps": 120,
+     "source": "results/main/dim-seed11.json",
+     "source_sha256": "1b994c8ba20340593f007d278f12cf3ed141c4a0204948bec75a74ec6e430b3d"
+    },
+    "joint": {
+     "sparsity": "0.2911",
+     "mmd_dim": "9.47",
+     "steps": 120,
+     "source": "results/main/joint-seed11.json",
+     "source_sha256": "308f070529a3714a675b6bf2412fb85ee20b424fd8890f9b536f35a4231cfd05"
+    }
+   }
+  },
+  {
+   "seed": 12,
+   "diff_joint_minus_dim": "-0.0532",
+   "arms": {
+    "control": {
+     "sparsity": "0.2852",
+     "mmd_dim": "24.68",
+     "steps": 120,
+     "source": "results/main/control-seed12.json",
+     "source_sha256": "a881464d094a8f30127d13113f18d93106ce5dc96f0fa69da846ace4ed6dd6e7"
+    },
+    "dim": {
+     "sparsity": "0.3394",
+     "mmd_dim": "1.42",
+     "steps": 120,
+     "source": "results/main/dim-seed12.json",
+     "source_sha256": "a36b7a462bd8f6855e971f2c52bdd89c65ea1b555f2152cea2d082bb8eb4bd24"
+    },
+    "joint": {
+     "sparsity": "0.2862",
+     "mmd_dim": "10.33",
+     "steps": 120,
+     "source": "results/main/joint-seed12.json",
+     "source_sha256": "d46c2069afd3c5dd4766e68e096d12977320ecdd0dfd87254b8b99078a12ca3d"
+    }
+   }
+  },
+  {
+   "seed": 13,
+   "diff_joint_minus_dim": "-0.0670",
+   "arms": {
+    "control": {
+     "sparsity": "0.2885",
+     "mmd_dim": "24.55",
+     "steps": 120,
+     "source": "results/main/control-seed13.json",
+     "source_sha256": "bc743f054438677ae6c2098700864652df0b29c90794f4a5acd582a59cdadb7a"
+    },
+    "dim": {
+     "sparsity": "0.3420",
+     "mmd_dim": "1.28",
+     "steps": 120,
+     "source": "results/main/dim-seed13.json",
+     "source_sha256": "7560355177fdea2bb47861b671075e862ec5cc50678a36d088de0bc6953e5085"
+    },
+    "joint": {
+     "sparsity": "0.2750",
+     "mmd_dim": "10.07",
+     "steps": 120,
+     "source": "results/main/joint-seed13.json",
+     "source_sha256": "d45230b841a7d4af92d664cc2a673a06de555684c9ef51e46b4696999709e0f4"
+    }
+   }
+  },
+  {
+   "seed": 14,
+   "diff_joint_minus_dim": "-0.0781",
+   "arms": {
+    "control": {
+     "sparsity": "0.2689",
+     "mmd_dim": "26.07",
+     "steps": 120,
+     "source": "results/main/control-seed14.json",
+     "source_sha256": "d480bfdfb359d0fa812cbc88126bb839c15abd27152861a3b25f261fd91bd177"
+    },
+    "dim": {
+     "sparsity": "0.3479",
+     "mmd_dim": "1.26",
+     "steps": 120,
+     "source": "results/main/dim-seed14.json",
+     "source_sha256": "53171b458bea508231fd8fa4c4418e7f0b61e9239fb5892cc9551b448dc0d0c5"
+    },
+    "joint": {
+     "sparsity": "0.2699",
+     "mmd_dim": "10.00",
+     "steps": 120,
+     "source": "results/main/joint-seed14.json",
+     "source_sha256": "b7942b2a21d2414a26b47d666c6155539d53e534b426d882cb971b9e77ffbfc0"
+    }
+   }
+  },
+  {
+   "seed": 15,
+   "diff_joint_minus_dim": "-0.0390",
+   "arms": {
+    "control": {
+     "sparsity": "0.2833",
+     "mmd_dim": "24.06",
+     "steps": 120,
+     "source": "results/main/control-seed15.json",
+     "source_sha256": "3e96efbf2b03f9d9303bfed89f56b7c1e185eacebd6fe97f33bd4cedcd4b500d"
+    },
+    "dim": {
+     "sparsity": "0.3208",
+     "mmd_dim": "1.47",
+     "steps": 120,
+     "source": "results/main/dim-seed15.json",
+     "source_sha256": "a31c5a5fc905da834710182be983af8a9490e68a648a2530cc78dedf75fdc1ee"
+    },
+    "joint": {
+     "sparsity": "0.2818",
+     "mmd_dim": "9.54",
+     "steps": 120,
+     "source": "results/main/joint-seed15.json",
+     "source_sha256": "a9c9f1fca03f4718cf4be5cc739f63c8734128774f71d9d63b3a59d8f39a933c"
+    }
+   }
+  }
+ ],
+ "data_sha256": "d7fc8c525ca5c7810c49f8ef58793b2b61bc6958354a2a108501e8f27475c55d"
+}

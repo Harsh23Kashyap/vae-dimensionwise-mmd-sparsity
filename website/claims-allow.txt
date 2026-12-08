@@ -1,0 +1,5 @@
+# Structural numbers: venue year and section number in the citation
+2019
+6.3
+# License version in the credit line (CC BY 4.0)
+4.0
